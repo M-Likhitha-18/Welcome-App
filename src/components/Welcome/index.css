@@ -1,0 +1,24 @@
+/* Write your CSS here */
+.container {
+  height: 100vh;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #1e293b;
+}
+.heading {
+  font-family: 'Bree Serif';
+  color: #f0bb03;
+}
+.paragraph {
+  font-family: 'Bree Serif';
+  color: #ffffff;
+}
+.button {
+  font-family: 'Bree Serif';
+  border-radius: 5px;
+  background-color: #ffffff;
+  color: black;
+}
